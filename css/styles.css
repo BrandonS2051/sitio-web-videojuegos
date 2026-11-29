@@ -1,0 +1,491 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #101010;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ENCABEZADO */
+.header {
+    background-color: #151515;
+    border-bottom: 1px solid #292929;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #a78bfa;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #c5c5c5;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #a78bfa;
+}
+
+.nav-button {
+    border: 1px solid #a78bfa;
+    padding: 9px 20px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background-color: #a78bfa;
+    color: #101010;
+}
+
+
+/* PRESENTACION PRINCIPAL */
+.hero {
+    min-height: 490px;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(ellipse at 80% 50%, #30244d 0%, transparent 45%),
+        #101010;
+}
+
+.hero-content {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.subtitle {
+    color: #a78bfa;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: #aaaaaa;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #a78bfa;
+    color: #101010;
+    padding: 13px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background-color: #c4b5fd;
+    transform: translateY(-2px);
+}
+
+
+/* CATALOGO */
+.catalog {
+    padding-top: 90px;
+    padding-bottom: 100px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+}
+
+.section-heading > p {
+    color: #999999;
+}
+
+.search-container {
+    margin-bottom: 25px;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 15px;
+    background-color: #1b1b1b;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-container input:focus {
+    border-color: #a78bfa;
+}
+
+
+/* FILTROS */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filter-button {
+    padding: 9px 20px;
+    border: 1px solid #393939;
+    border-radius: 20px;
+    background-color: transparent;
+    color: #cccccc;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-button:hover,
+.filter-button.active {
+    background-color: #a78bfa;
+    color: #101010;
+    border-color: #a78bfa;
+}
+
+
+/* TARJETAS */
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.game-card {
+    background-color: #1b1b1b;
+    border: 1px solid #303030;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    border-color: #a78bfa;
+}
+
+.game-cover {
+    height: 180px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.game-cover span {
+    font-size: 13px;
+    color: #ffffff;
+    opacity: 0.7;
+}
+
+.game-cover strong {
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+
+.cover-one {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.65)),
+        url("../img/cod.jpg");
+}
+
+.cover-two {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.65)),
+        url("../img/minecraft.jpg");
+}
+
+.cover-three {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.65)),
+        url("../img/fc.jpg");
+}
+
+.cover-four {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.65)),
+        url("../img/resident.jpg");
+}
+
+.cover-five {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.65)),
+        url("../img/tekken.jpg");
+}
+
+.cover-six {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.65)),
+        url("../img/gta.jpg");
+}
+
+.game-cover {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.game-info {
+    padding: 20px;
+}
+
+.game-category {
+    color: #a78bfa;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.game-info h3 {
+    margin: 7px 0;
+    font-size: 21px;
+}
+
+.game-info p {
+    color: #aaaaaa;
+    font-size: 14px;
+    min-height: 45px;
+}
+
+.details-button {
+    margin-top: 18px;
+    background: transparent;
+    border: 1px solid #a78bfa;
+    color: #a78bfa;
+    border-radius: 5px;
+    padding: 9px 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.details-button:hover {
+    background-color: #a78bfa;
+    color: #101010;
+}
+
+.no-results {
+    color: #aaaaaa;
+    text-align: center;
+    padding: 30px;
+}
+
+
+/* NOSOTROS */
+.about {
+    background-color: #191919;
+    padding: 85px 0;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 700px;
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p:last-child {
+    color: #aaaaaa;
+}
+
+
+/* VENTANA DE DETALLES */
+.game-dialog {
+    background-color: #202020;
+    color: white;
+    border: 1px solid #a78bfa;
+    border-radius: 12px;
+    padding: 35px;
+    width: 90%;
+    max-width: 450px;
+    margin: auto;
+}
+
+.game-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.game-dialog h2 {
+    margin-bottom: 15px;
+}
+
+.game-dialog p {
+    color: #cccccc;
+}
+
+.close-button {
+    float: right;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* PIE DE PAGINA */
+.footer {
+    padding: 30px 0;
+    background-color: #101010;
+    border-top: 1px solid #292929;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    color: #888888;
+    font-size: 13px;
+}
+
+
+/* DISEÑO RESPONSIVO */
+@media (max-width: 800px) {
+
+    .game-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        padding: 15px 0;
+        gap: 15px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .nav-button {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 420px;
+    }
+
+    .game-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .game-cover {
+        height: 200px;
+    }
+
+    .about h2 {
+        font-size: 25px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* MEJORAS DE ACCESIBILIDAD Y UX */
+
+/* Navegacion con teclado */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #c4b5fd;
+    outline-offset: 4px;
+}
+
+/* Transiciones suaves */
+button,
+a {
+    transition: all 0.3s ease;
+}
+
+/* Mejorar lectura */
+::selection {
+    background-color: #a78bfa;
+    color: #101010;
+}
+
+/* Evitar animaciones para usuarios que las desactivan */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

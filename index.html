@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explora videojuegos, descubre nuevos títulos y encuentra tu próximo juego favorito.">
+
+    <title>Mi Sitio Gaming | Videojuegos</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#inicio" class="logo">MI SITIO<span>GAMING.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#catalogo">Videojuegos</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+            </ul>
+
+            <a href="#catalogo" class="nav-button">Explorar</a>
+
+        </nav>
+    </header>
+
+
+    <!-- SECCION PRINCIPAL -->
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="container hero-content">
+
+                <p class="subtitle">EL UNIVERSO DE LOS VIDEOJUEGOS</p>
+
+                <h1>DESCUBRE TU<br>PRÓXIMA AVENTURA.</h1>
+
+                <p class="hero-description">
+                    Explora diferentes mundos, descubre nuevos videojuegos
+                    y encuentra tu próxima experiencia favorita.
+                </p>
+
+                <a href="#catalogo" class="main-button">
+                    Explorar videojuegos
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATALOGO -->
+        <section class="catalog container" id="catalogo">
+
+            <div class="section-heading">
+                <div>
+                    <p class="subtitle">NUESTRO CATÁLOGO</p>
+                    <h2>Explora videojuegos</h2>
+                </div>
+                <p>Encuentra tu próxima aventura.</p>
+            </div>
+
+
+            <!-- BUSCADOR -->
+            <div class="search-container">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Buscar videojuegos..."
+                    aria-label="Buscar videojuegos"
+                >
+
+            </div>
+
+
+            <!-- FILTROS -->
+            <div class="filters">
+
+                <button class="filter-button active" data-filter="todos">
+                    Todos
+                </button>
+
+                <button class="filter-button" data-filter="accion">
+                    Acción
+                </button>
+
+                <button class="filter-button" data-filter="aventura">
+                    Aventura
+                </button>
+
+                <button class="filter-button" data-filter="deportes">
+                    Deportes
+                </button>
+
+                <button class="filter-button" data-filter="terror">
+                    Terror
+                </button>
+
+            </div>
+
+
+            <!-- TARJETAS DE VIDEOJUEGOS -->
+            <div class="game-grid" id="gameGrid">
+
+                <article class="game-card" data-category="accion">
+                    <div class="game-cover cover-one">
+                        <span>01</span>
+                        <strong>CALL OF DUTY</strong>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-category">Acción</span>
+                        <h3>Call of Duty</h3>
+                        <p>Una experiencia de acción y estrategia.</p>
+                        <button class="details-button"
+                            data-title="Call of Duty"
+                            data-description="Una serie de videojuegos de acción centrada en experiencias de combate y estrategia.">
+                            Ver detalles
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="game-card" data-category="aventura">
+                    <div class="game-cover cover-two">
+                        <span>02</span>
+                        <strong>MINECRAFT</strong>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-category">Aventura</span>
+                        <h3>Minecraft</h3>
+                        <p>Construye, explora y crea tu propio mundo.</p>
+                        <button class="details-button"
+                            data-title="Minecraft"
+                            data-description="Un videojuego de exploración y construcción donde puedes crear mundos utilizando bloques.">
+                            Ver detalles
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="game-card" data-category="deportes">
+                    <div class="game-cover cover-three">
+                        <span>03</span>
+                        <strong>EA SPORTS FC</strong>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-category">Deportes</span>
+                        <h3>EA Sports FC</h3>
+                        <p>Disfruta de la emoción del fútbol.</p>
+                        <button class="details-button"
+                            data-title="EA Sports FC"
+                            data-description="Una serie de simulación de fútbol con equipos, jugadores y competiciones.">
+                            Ver detalles
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="game-card" data-category="terror">
+                    <div class="game-cover cover-four">
+                        <span>04</span>
+                        <strong>RESIDENT EVIL</strong>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-category">Terror</span>
+                        <h3>Resident Evil</h3>
+                        <p>Una aventura de misterio y supervivencia.</p>
+                        <button class="details-button"
+                            data-title="Resident Evil"
+                            data-description="Una conocida saga de videojuegos de terror, misterio y supervivencia.">
+                            Ver detalles
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="game-card" data-category="accion">
+                    <div class="game-cover cover-five">
+                        <span>05</span>
+                        <strong>TEKKEN 8</strong>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-category">Acción</span>
+                        <h3>Tekken 8</h3>
+                        <p>Combates intensos entre grandes luchadores.</p>
+                        <button class="details-button"
+                            data-title="Tekken 8"
+                            data-description="Un videojuego de lucha que enfrenta a diferentes personajes en combates competitivos.">
+                            Ver detalles
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="game-card" data-category="aventura">
+                    <div class="game-cover cover-six">
+                        <span>06</span>
+                        <strong>GTA V</strong>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-category">Aventura</span>
+                        <h3>GTA V</h3>
+                        <p>Explora una ciudad llena de posibilidades.</p>
+                        <button class="details-button"
+                            data-title="GTA V"
+                            data-description="Un videojuego de mundo abierto ambientado en una ciudad ficticia.">
+                            Ver detalles
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="noResults" class="no-results" hidden>
+                No se encontraron videojuegos.
+            </p>
+
+        </section>
+
+
+        <!-- NOSOTROS -->
+        <section class="about" id="nosotros">
+
+            <div class="container about-content">
+
+                <p class="subtitle">SOBRE NOSOTROS</p>
+
+                <h2>UN ESPACIO PARA LOS AMANTES DE LOS VIDEOJUEGOS.</h2>
+
+                <p>
+                    Nuestro objetivo es ofrecer un espacio sencillo,
+                    moderno y accesible para descubrir videojuegos.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- VENTANA DE DETALLES -->
+    <dialog id="gameDialog" class="game-dialog">
+
+        <button id="closeDialog" class="close-button"
+            aria-label="Cerrar ventana">×</button>
+
+        <p class="subtitle">INFORMACIÓN DEL VIDEOJUEGO</p>
+
+        <h2 id="dialogTitle"></h2>
+
+        <p id="dialogDescription"></p>
+
+    </dialog>
+
+
+    <!-- PIE DE PAGINA -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <p>MI SITIO GAMING.</p>
+
+            <p>Proyecto académico de desarrollo web UI/UX.</p>
+
+            <p>© 2026 - Todos los derechos reservados.</p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
