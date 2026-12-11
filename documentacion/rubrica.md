@@ -42,4 +42,4 @@ Se recomienda continuar realizando pruebas en diferentes dispositivos y mejorar 
 
 ## 4. Conclusion
 
-La rubrica permite evaluar el desarrollo del sitio web y reconocer los aspectos que cumplen con los principios de diseño UI/UX, asi como aquellos que pueden mejorarse.
+El sitio web obtuvo una puntuación de 27 sobre 28 puntos, demostrando un buen cumplimiento de los criterios técnicos, visuales y funcionales establecidos. Se identifican oportunidades de mejora en accesibilidad.

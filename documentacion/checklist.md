@@ -33,6 +33,8 @@
 - [x] Las tarjetas del catálogo se organizan correctamente.
 - [x] Los filtros se acomodan en pantallas pequeñas.
 - [x] La ventana de detalles se visualiza correctamente en móvil.
+- [x] Se realizaron pruebas de visualización en dispositivos móviles.
+- [x] Se guardaron capturas de evidencia de las pruebas.
 
 ## 5. Control de versiones y publicación
 
@@ -45,11 +47,11 @@
 ## 6. Documentación
 
 - [x] Se creó el archivo README.md.
-- [ ] Se completó la bitácora de aprendizaje.
-- [ ] Se elaboró la rúbrica de evaluación.
-- [ ] Se realizó la autoevaluación.
-
+- [x] Se completó la bitácora de aprendizaje.
+- [x] Se elaboró y completó la rúbrica de evaluación.
+- [x] Se realizó la autoevaluación.
 ## Resultado
 
 El proyecto cuenta con una estructura funcional, diseño minimalista,
 elementos interactivos y publicación en GitHub Pages.
+El sitio web fue probado en vista móvil y se verificó la correcta visualización de sus principales elementos.
