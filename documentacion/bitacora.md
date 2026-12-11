@@ -73,3 +73,20 @@ Considero que puedo mejorar el diseño visual, ampliar el catalogo de videojuego
 El desarrollo de este proyecto permitio aplicar conocimientos de programacion web y comprender la importancia de combinar estructura, diseño e interactividad.
 
 Tambien permitio conocer herramientas de control de versiones y publicacion de sitios web mediante Git y GitHub.
+
+## Pruebas de funcionamiento y adaptación móvil
+
+Se realizaron pruebas utilizando la vista de dispositivo móvil del navegador.
+
+Resultados:
+- Se comprobó que el encabezado y el menú se visualizan correctamente.
+- El título y los textos se adaptan al ancho de la pantalla.
+- Las tarjetas del catálogo se organizan en una sola columna.
+- Los filtros se distribuyen en varias filas.
+- La ventana de detalles del videojuego se visualiza correctamente y permite cerrar la ventana.
+
+Dificultades:
+- Fue necesario revisar la distribución de los elementos en pantallas pequeñas.
+
+Resultado final:
+El sitio web se adapta visualmente al formato móvil y sus principales elementos se pueden visualizar correctamente.

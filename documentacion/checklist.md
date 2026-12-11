@@ -29,10 +29,10 @@
 
 ## 4. Responsividad y accesibilidad
 
-- [x] Se agregaron reglas CSS para dispositivos móviles.
-- [x] Se incorporaron indicadores de navegación por teclado.
-- [ ] Se comprobó el funcionamiento en diferentes dispositivos.
-- [ ] Se realizó una revisión completa de accesibilidad.
+- [x] El sitio se adapta a pantallas de celular.
+- [x] Las tarjetas del catálogo se organizan correctamente.
+- [x] Los filtros se acomodan en pantallas pequeñas.
+- [x] La ventana de detalles se visualiza correctamente en móvil.
 
 ## 5. Control de versiones y publicación
 
